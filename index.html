@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="theme-color" content="#5B7CFA">
+    <meta name="description" content="一人公司 AI 获客增长手册：定位、漏斗、实验、内容、合规、复盘，六步冷启动。">
+    <title>AI 获客增长手册</title>
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+    <div id="app">
+        <header class="topbar" id="topbar">
+            <button class="topbar__back" id="navBack" aria-label="返回">‹</button>
+            <h1 class="topbar__title" id="topbarTitle">AI 获客增长手册</h1>
+            <span class="topbar__spacer"></span>
+        </header>
+
+        <main class="main" id="main">
+            <!-- 页面内容由 app.js 渲染 -->
+        </main>
+
+        <nav class="tabbar" id="tabbar">
+            <a class="tabbar__item" data-tab="home" href="#/home">
+                <span class="tabbar__icon">◎</span><span class="tabbar__label">工作台</span>
+            </a>
+            <a class="tabbar__item" data-tab="content" href="#/content">
+                <span class="tabbar__icon">▤</span><span class="tabbar__label">内容</span>
+            </a>
+            <a class="tabbar__item" data-tab="review" href="#/review">
+                <span class="tabbar__icon">↻</span><span class="tabbar__label">复盘</span>
+            </a>
+            <a class="tabbar__item" data-tab="plan" href="#/plan">
+                <span class="tabbar__icon">▦</span><span class="tabbar__label">计划</span>
+            </a>
+        </nav>
+
+        <div class="toast" id="toast"></div>
+    </div>
+
+    <script src="js/store.js"></script>
+    <script src="js/generator.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/app-pages.js"></script>
+</body>
+</html>
